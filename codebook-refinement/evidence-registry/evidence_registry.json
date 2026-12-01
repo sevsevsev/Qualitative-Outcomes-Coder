@@ -1,5 +1,5 @@
 {
- "registryVersion": "1.1.0",
+ "registryVersion": "1.2.0",
  "rule": "Evidence credits program models, not wording. A code or wording alone never earns more than \"possible link, model not confirmed\". Only claims an independent verifier fetched, with a verbatim excerpt, enter this file.",
  "tiers": {
   "tested": "Causal studies of a matching program model.",
@@ -4279,7 +4279,8 @@
     "Y1.1"
    ],
    "to": [
-    "S5,S6"
+    "S5",
+    "S6"
    ],
    "tier": "research-associated",
    "summary": "Step finding: a child's reading level in kindergarten to grade 2 is associated with their later state reading test results in grade 3, and grade 3 reading with grade 8 reading. In Philadelphia, spring reading screener scores in kindergarten, grade 1 and grade 2 correlated 0.50, 0.53 and 0.73 with the grade 3 English language arts test, and kindergarten entry scores 0.42.",
@@ -4323,7 +4324,8 @@
     "Y1.14"
    ],
    "to": [
-    "S3,S4"
+    "S3",
+    "S4"
    ],
    "tier": "research-associated",
    "summary": "Step finding: fewer suspensions are associated with less dropping out and more on-time graduation. Middle schools that suspend more raised dropout by 1.7 percentage points in Charlotte (school boundary change) and lowered on-time graduation by about 2 points in North Carolina; in Florida each added ninth-grade suspension cut the odds of graduating by 20 percent.",
@@ -4345,7 +4347,8 @@
     "Y1.14"
    ],
    "to": [
-    "S6,S8"
+    "S6",
+    "S8"
    ],
    "tier": "research-associated",
    "summary": "Step finding: being suspended is associated with lower math and reading test scores. A Philadelphia study following the same students over time found a suspension lowered the suspended student's math and reading achievement; a meta-analysis and studies in New York City, Arkansas and elsewhere found the same direction.",
@@ -4367,7 +4370,9 @@
     "Y1.14"
    ],
    "to": [
-    "S1,S6,S8"
+    "S1",
+    "S6",
+    "S8"
    ],
    "tier": "checked, not supported",
    "summary": "Step finding, checked and not supported: when Philadelphia cut suspensions for minor conduct in 2012-13, students with an earlier conduct suspension had 1.45 fewer absences but no change in achievement, and across the District truancy rose and math and English language arts achievement fell.",
@@ -4377,6 +4382,139 @@
    "claims": [
     "E-012",
     "E-013"
+   ]
+  },
+  {
+   "id": "EP-06",
+   "source": "evidence registry",
+   "from": [
+    "Y1.9",
+    "Y1.15"
+   ],
+   "to": [
+    "S1",
+    "S6",
+    "S8"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program type, checked and not supported for test scores or grades: after-school and other out-of-school youth development programs. A meta-analysis of 24 randomized trials found a small but significant effect on academic achievement, but the measures it pools are not stated. A matched study of 17,856 Boys & Girls Club members in California, adjusted for earlier attendance and grades, found more members attending 95 percent or more of days (45 percent against 41 percent), no difference in grades, and fewer passing the state math and English tests.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "The meta-analysis could be checked from its abstract only, so its effect size and whether it uses school records are unknown. The California study was done with Boys & Girls Clubs staff, is not peer reviewed, and is one study, which is below the bar for an association even for the attendance gain. Sits beside L-44 (after-school centers and attendance, associated) and L-12 (national after-school centers evaluation, no test score effect).",
+   "claims": [
+    "E-021",
+    "E-023"
+   ]
+  },
+  {
+   "id": "EP-07",
+   "source": "evidence registry",
+   "from": [
+    "Y3.2",
+    "Y1.9",
+    "Y1.15"
+   ],
+   "to": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program type, checked and not supported: volunteer mentoring, in school or in the community. Three Washington State Institute for Public Policy meta-analyses found no significant effect on attendance, grades, test scores, dropping out or graduation for school-based mentoring, and for community-based mentoring a graduation effect that was not significant once adjusted for study quality (0.10, against 0.29 unadjusted). A federal research review describes effects as small to moderate, with large randomized trials of school-based mentoring finding small or no effects.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "Some mentoring program models with a defined role do move attendance: see the tested Check and Connect model for grades 5 to 7 (L-109) and the foster-care education specialist (L-111). This row is about mentoring as a general program type. The review is a narrative summary, not a meta-analysis, and is not peer reviewed. Sits beside L-22 (mentoring meta-analysis) and L-110 (federal Student Mentoring Program trial).",
+   "claims": [
+    "E-022",
+    "E-024",
+    "E-025",
+    "E-034"
+   ]
+  },
+  {
+   "id": "EP-08",
+   "source": "evidence registry",
+   "from": [
+    "Y4.2",
+    "Y3.2",
+    "Y1.9"
+   ],
+   "to": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program model, checked and not supported for District indicators: group counseling programs run by community providers in Chicago. A randomized trial of Working on Womanhood with 3,749 high school girls cut trauma symptoms by 22 percent but had no effect on days present, grades, course failure, credits or freshman on-track status. A randomized trial of Choose to Change (mentoring plus group counseling) with 2,074 youth cut the chance of any arrest by 18 percent and raised a school engagement index slightly (0.03 to 0.05 standard deviations, mostly fewer misconduct incidents) with no effect on graduation.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "Strong designs with real mental health and safety gains, valued under the Board guardrail on social, emotional and mental health supports, but no gain on attendance or graduation. Working on Womanhood raised out-of-school suspensions slightly in year 2. The Choose to Change paper is a preprint, not peer reviewed. Sits beside L-15 and L-16 (Becoming a Man).",
+   "claims": [
+    "E-026",
+    "E-033"
+   ]
+  },
+  {
+   "id": "EP-09",
+   "source": "evidence registry",
+   "from": [
+    "Y7.3",
+    "Y7.1"
+   ],
+   "to": [
+    "S1",
+    "S3",
+    "S4"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program type, checked and not supported: paid summer jobs and internships. Philadelphia's own randomized trial of WorkReady (with the Philadelphia Youth Network, 4,497 applicants, District records) found fewer arrests but no change in staying in school or graduating, ruling out a gain of more than 2 percent, and no clear gain in other school outcomes. Non-random studies elsewhere found small gains: Boston summer internships, about 2 more school days and slightly higher state test scores, with no gain in passing the test needed to graduate; Detroit summer jobs, graduation 87 against 82 percent and chronic absence 2 points lower.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "The Philadelphia trial is a working paper, not peer reviewed, but it is the strongest and most local design, so it decides the tier. The Boston and Detroit gains come from matched or applicant comparisons where employers chose participants, so they may reflect who takes part. Sits beside L-70, L-71 and L-73 (summer jobs in Chicago and New York City).",
+   "claims": [
+    "E-027",
+    "E-028",
+    "E-029"
+   ]
+  },
+  {
+   "id": "EP-10",
+   "source": "evidence registry",
+   "from": [
+    "Y7.4",
+    "Y7.1"
+   ],
+   "to": [
+    "S4"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program type, checked and not supported for partner programs: career and technical education. In Philadelphia, students in District career and technical programs graduated within four years more often (72.2 against 66.6 percent for the 2011-12 ninth-grade cohort, and the gap held after controlling for other characteristics; 74.3 against 68.2 and 72.9 against 70.7 percent for the next two cohorts, without adjustment). A meta-analysis of career academies found no significant effect on graduation or test scores.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "These are District school programs of study, not partner career exploration, so a partner cannot claim them. The Philadelphia reports are internal District evaluations, not peer reviewed, and only the earliest cohort shows adjustment, so students who choose career and technical programs may differ. Sits beside L-133 (career and technical education and graduation) and L-77 (career academies).",
+   "claims": [
+    "E-030",
+    "E-031",
+    "E-032"
+   ]
+  },
+  {
+   "id": "EP-11",
+   "source": "evidence registry",
+   "from": [
+    "Y8.1",
+    "Y2.6"
+   ],
+   "to": [
+    "S1"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program model, checked and not supported: coached recess (Playworks). Across 4,361 California elementary schools, schools with Playworks had a chronic absence rate about 0.6 points lower in adjusted school-level models, and high-dose schools 24.6 against 26.4 percent.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "School-level, not student-level, and the abstract does not say whether earlier attendance was taken into account. Checked from the abstract only. A Playworks staff member is a co-author and Playworks funded the study. Sits beside L-62 (coached recess, very small attendance gain) and L-57 (athletic participation and absences).",
+   "claims": [
+    "E-035"
    ]
   }
  ],
@@ -4864,6 +5002,171 @@
    "effect_as_reported": "Significant inverse suspension-achievement relationship; significant positive suspension-dropout relationship; moderated by suspension type and study or participant characteristics",
    "excerpt": "A meta-analysis was conducted on 53 cases from 34 studies. The results revealed a significant inverse relationship between suspensions and achievement, along with a significant positive relationship between suspensions and dropout.",
    "checked_in": "evidence-registry/verification/batch1_results.csv"
+  },
+  "E-021": {
+   "verdict": "PARTIAL",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s10964-016-0555-6&resultType=core&format=json",
+   "design": "Meta-analysis of 24 randomized controlled trials",
+   "population_location": "Young people aged 10-19 in PYD interventions outside school hours; 23,258 participants (international)",
+   "outcome": "Academic achievement; psychological adjustment; problem behavior; sexual risk behavior; prosocial/positive social behavior",
+   "effect_as_reported": "Abstract gives no effect sizes: \"small but significant effect on academic achievement and psychological adjustment\"; no significant effects for sexual risk behaviors, problem behavior or positive social behaviors; low-risk youth benefited more than high-risk youth.",
+   "excerpt": "Positive youth development interventions had a small but significant effect on academic achievement and psychological adjustment. No significant effects were found for sexual risk behaviors, problem behavior or positive social behaviors.",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-022": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://ojjdp.ojp.gov/nmrc-mentoring-enhancing-school-attendance.pdf",
+   "design": "Narrative research review (National Mentoring Resource Center)",
+   "population_location": "Youth in mentoring programs, mostly US studies",
+   "outcome": "School attendance, academic performance (grades, test scores) and educational attainment (graduation, credits earned)",
+   "effect_as_reported": "Qualitative: mentoring has \"small-to-moderate\" impact on academic outcomes; large RCTs \"tend to find small, and in some cases, no effects\"; instrumental programs \"tend to have a larger than average impact on mentees' academic performance\".",
+   "excerpt": "In general, empirical studies reveal that mentoring programs tend to have \"small-to-moderate\" impact on mentees' academic outcomes.",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-023": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.researchforaction.org/wp-content/uploads/2025/07/BGCA_StateReport_CA_07252024-1.pdf",
+   "design": "Observational; propensity-score matching plus regression adjustment using state administrative records",
+   "population_location": "17,856 Boys & Girls Club members with education data from 234 of 884 California Clubs, 2021-22, vs matched non-members",
+   "outcome": "School attendance >=95%; GPA 2.5+; state math and ELA test passing",
+   "effect_as_reported": "Matched/regression-adjusted: high attendance 45% vs 41% (significant); GPA 2.5+ similar (no difference); smaller share passed math and ELA (significant); ELA gap reduced from 7 points descriptively to 3 points after matching.",
+   "excerpt": "A statistically significant larger share of Club members (45%) had high attendance rates in schools, compared to similar students who were not Club members (41%).",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-024": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://wsipp.wa.gov/BenefitCost/Program/764",
+   "design": "WSIPP meta-analysis with benefit-cost model",
+   "population_location": "Students around age 11 in school-based volunteer mentoring programs",
+   "outcome": "GPA; test scores; office discipline referrals; school attendance",
+   "effect_as_reported": "GPA: 4 ES, treatment N 1,335, ES -0.028 (SE 0.039); unadjusted -0.030, p=0.431. Test scores: 1 ES, N 1,163, ES -0.057 (SE 0.050); unadjusted -0.057, p=0.253. Attendance: 3 ES, N 1,275, ES 0.054 (SE 0.040); unadjusted -0.037, p=0.763. Office discipline referrals: 3 ES, N 172, ES -0.128, unadjusted -0.243, p=0.253. Benefit-cost: benefits minus costs ($14,204); 13% chance benefits exceed costs.",
+   "excerpt": "School attendance ^^ Number or percentage of school days present in a given enrollment period. 11 Primary 3 1275 0.054 0.040 11 n/a n/a n/a -0.037 0.763",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-025": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://wsipp.wa.gov/BenefitCost/Program/767",
+   "design": "WSIPP meta-analysis with benefit-cost model",
+   "population_location": "At-risk youth (mean age about 15) paired with volunteer community-based mentors",
+   "outcome": "High school graduation; GPA; school attendance; also crime, office referrals, alcohol and cannabis use",
+   "effect_as_reported": "HS graduation: 2 ES, treatment N 758, ES 0.101 (SE 0.143); unadjusted random-effects ES 0.293, p=0.040. GPA: 3 ES, N 322, ES 0.047 (SE 0.087); unadjusted 0.106, p=0.226. Attendance: 1 ES, N 76, ES 0.186 (SE 0.224); p=0.406. Crime: 4 ES, N 886, ES -0.051, unadjusted -0.258, p=0.289.",
+   "excerpt": "High school graduation On-time completion of high school with a diploma (excluding GED attainment). 15 Primary 2 758 0.101 0.143 18 0.101 0.143 18 0.293 0.040",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-026": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10246898/fullTextXML",
+   "design": "Randomized controlled trial (block-randomized within school-by-grade), ITT and IV estimates on administrative data",
+   "population_location": "3,749 9th-11th grade girls in Chicago Public Schools, randomized fall 2017",
+   "outcome": "PTSD, anxiety, depression; attendance (days present), GPA, freshman on-track, course failure, credits earned, discipline",
+   "effect_as_reported": "22% reduction in PTSD symptom severity; significant decreases in anxiety and depression. Year 1 ITT: GPA 0.003 (SE 0.026); failed any course 0.01 (0.015); credits earned 0.007 (0.031); days present 0.892 (0.809); freshman on-track 0.025 (0.018). Year 2 out-of-school suspension ITT 0.033* (0.015).",
+   "excerpt": "We observed no clinically or statistically significant differences between treatment and control participants in overall attendance, GPA, or freshman on-track status.",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-027": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.nber.org/system/files/working_papers/w28705/w28705.pdf",
+   "design": "Two randomized controlled trials (lotteries) of summer youth employment programs",
+   "population_location": "Philadelphia WorkReady applicants, summers 2017-2018 (N=4,497); Chicago One Summer Chicago Plus applicants (N=5,405)",
+   "outcome": "Arrests and criminal justice involvement; school persistence (graduated or still enrolled); GPA, days absent, suspensions (appendix)",
+   "effect_as_reported": "Participation reduces criminal justice involvement in both cities; no significant change in school persistence, ruling out more than a 2 percent increase; appendix tables A6-A9 show no clear improvements in other education outcomes, point estimates tend to be negative.",
+   "excerpt": "There are no significant changes in school persistence, defined as either remaining enrolled in school or having graduated. Point estimates are small, ruling out more than a 2 percent increase for those offered the program in either city.",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-028": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.aeaweb.org/content/file?id=16646",
+   "design": "Quasi-experimental: Mahalanobis distance matching, with naive OLS and student fixed-effects models for comparison",
+   "population_location": "723 Boston Public Schools students in grades 8-11 placed in Boston PIC private-sector summer internships, summer 2015",
+   "outcome": "Attendance days and truancy (2015-16); MCAS scores and passing; SAT taking and scores",
+   "effect_as_reported": "Naive OLS: about nine additional school days; MDM: \"just 2 additional days of attendance with only one less day of truancy\"; MCAS: small increase of a few points in normalized scores, more proficient, but not more likely to pass for graduation; 4 percentage points more likely to take the SAT; no SAT score improvement.",
+   "excerpt": "Employing the MDM matching model further reduces these gains to just 2 additional days of attendance with only one less day of truancy.",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-029": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://youthpolicylab.umich.edu/uploads/gdyt-2020__final-web.pdf",
+   "design": "Non-experimental comparison of participants vs non-selected applicants, with regression controls (and fixed effects)",
+   "population_location": "Detroit youth in Grow Detroit's Young Talent summer employment, 2015 and 2016 cohorts (headline figures from the 2015 cohort)",
+   "outcome": "K-12 enrollment, chronic absenteeism, SAT taking, high school graduation",
+   "effect_as_reported": "2015 cohort, non-selected vs participants: enrolled 93.1% vs 95.0% (+1.9*); chronically absent 33.0% vs 30.7% (-2.3*); took SAT 69.2% vs 73.3% (+4.1*); graduated HS 82.0% vs 87.3% (+5.3*). Bottom-half 8th-grade math youth 7 points more likely to graduate; top-half no gains on enrollment, SAT or graduation but 2.7-point drop in chronic absenteeism.",
+   "excerpt": "Two years after participation, GDYT youth are more likely to remain enrolled in school, less likely to be chronically absent, more likely to take the SAT, and more likely to graduate high school.",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-030": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://philasd.org/research/wp-content/uploads/sites/90/2021/02/CTE-2014-15-Program-Evaluation-Research-Report-May-2016.pdf",
+   "design": "District descriptive evaluation with chi-square tests and logistic regressions",
+   "population_location": "10,380 first-time 9th graders in the School District of Philadelphia, 2011-12, followed through 2014-15",
+   "outcome": "Four-year graduation; persistence in CTE",
+   "effect_as_reported": "Four-year graduation 72.2% CTE vs 66.6% non-CTE, chi2(1)=23.24, p<.001; CTE students more likely to graduate controlling for other characteristics \"at almost all levels of analysis\"; drop-risk markers: 9th-grade ADA below 85% and failing marks in English and Math.",
+   "excerpt": "Non-CTE students graduated at a rate of 66.6%, with CTE students graduating at the higher rate of 72.2%, χ2(1) = 23.24, p < .001.",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-031": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.philasd.org/research/wp-content/uploads/sites/90/2019/06/CTESlidedeck_Cohort1314_Cohort1415_PUBLIC_Final.pdf",
+   "design": "Descriptive cohort comparison (slide report)",
+   "population_location": "School District of Philadelphia first-time 9th graders in 2013-14 and 2014-15, followed four years",
+   "outcome": "Four-year graduation rate; prior attendance and test scores",
+   "effect_as_reported": "2013-14 cohort: 74.3% CTE vs 68.2% non-CTE; 2014-15: 72.9% vs 70.7%. CTE school vs CTE program: 92.7% vs 67.6% (2013-14) and 91.4% vs 67.8% (2014-15).",
+   "excerpt": "CTE students had a higher graduation rate (74.3%) than Non-CTE students (68.2%)",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-032": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://wsipp.wa.gov/BenefitCost/Program/666",
+   "design": "WSIPP meta-analysis with benefit-cost model",
+   "population_location": "High school students (age about 15) in CTE academies: Career Academies and Linked Learning (California)",
+   "outcome": "HS graduation; test scores; earnings; hours worked; public and food assistance; 2- and 4-year degrees",
+   "effect_as_reported": "HS graduation: 3 ES, treatment N 1,129, ES 0.057 (SE 0.053), p=0.285. Test scores: 3 ES, N 585, ES 0.051 (SE 0.048), p=0.288. Earnings: 1 ES, N 770, ES 0.106 (SE 0.041), p=0.010. 2-year degree 0.040 (p=0.685); 4-year degree -0.082 (p=0.339).",
+   "excerpt": "High school graduation On-time completion of high school with a diploma (excluding GED attainment). 15 Primary 3 1129 0.057 0.053 18 0.057 0.053 18 0.057 0.285",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-033": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://crimelab.uchicago.edu/wp-content/uploads/sites/2/2025/07/ssrn-5303292.pdf",
+   "design": "Randomized controlled trial, eight cohorts, ITT and TOT estimates, up to five years follow-up",
+   "population_location": "2,074 Chicago youth (1,052 treatment, 1,022 control) at elevated risk of justice involvement",
+   "outcome": "Arrests (any, number, violent); school engagement index; high school graduation",
+   "effect_as_reported": "Any arrest over 24 months down 18% (p<0.01 after adjustment), no impact on number of arrests; violent-crime arrest probability down 23%; school index +0.03 and +0.05 SD in semesters 1 and 2 (ITT range 0.033-0.048, TOT 0.053-0.078), driven by fewer misconducts, not GPA; no effect on HS graduation. Take-up 62%.",
+   "excerpt": "Looking at the effects on the individual components, we find that most of this is driven by positive behavior change in school (e.g. a reduction in the number of misconducts) rather than through improved academic performance (e.g. GPA).",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-034": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://wsipp.wa.gov/BenefitCost/Program/1078",
+   "design": "WSIPP meta-analysis with benefit-cost model",
+   "population_location": "Mostly elementary and middle school students (age about 9) in school-based mentoring programs with attendance as a primary goal",
+   "outcome": "School absence; dropout; HS graduation; GPA; test scores; office discipline referrals",
+   "effect_as_reported": "School absence: 5 ES, treatment N 6,865, ES -0.049 (SE 0.041), p=0.235. Dropout: 1 ES, N 276, ES 0.119, p=0.353. HS graduation: N 276, ES -0.010, p=0.925. GPA: N 1,972, ES -0.017, p=0.567. Test scores: 2 ES, N 3,135, ES -0.030, p=0.226. Office discipline referrals: 1 ES, N 16, ES -1.044, p=0.006.",
+   "excerpt": "School absence Number of school days missed in a given enrollment period. 9 Primary 5 6865 -0.049 0.041 10 -0.049 0.041 10 -0.049 0.235",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-035": {
+   "verdict": "PARTIAL",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/josh.70138&resultType=core&format=json",
+   "design": "Observational school-level study with adjusted regression models",
+   "population_location": "4,361 California Title I elementary schools, 2022-23 and 2023-24; 384 Playworks-exposed (85 high-dose, 299 low-dose)",
+   "outcome": "Proportion of students chronically absent, overall and by race/ethnicity",
+   "effect_as_reported": "Playworks-exposed schools 0.6% lower proportion chronically absent (95% CI -1.1 to -0.1); Hispanic students -1.95% (95% CI -3.7 to -0.5); high-dose 24.6% vs 26.4% (95% CI -2.7 to -0.7).",
+   "excerpt": "Playworks-exposed schools had a 0.6% (95% CI, -1.1 to -0.1) lower proportion of chronic absenteeism than nonexposed schools, with notable differences among Hispanic students (-1.95%; 95% CI, -3.7 to -0.5).",
+   "checked_in": "evidence-registry/verification/batch2_results.csv"
   },
   "KV-002": {
    "verdict": "SUPPORTED",

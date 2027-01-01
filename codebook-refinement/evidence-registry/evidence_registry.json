@@ -1,5 +1,5 @@
 {
- "registryVersion": "1.2.0",
+ "registryVersion": "1.3.0",
  "rule": "Evidence credits program models, not wording. A code or wording alone never earns more than \"possible link, model not confirmed\". Only claims an independent verifier fetched, with a verbatim excerpt, enter this file.",
  "tiers": {
   "tested": "Causal studies of a matching program model.",
@@ -4516,6 +4516,160 @@
    "claims": [
     "E-035"
    ]
+  },
+  {
+   "id": "EP-12",
+   "source": "evidence registry",
+   "from": [
+    "Y1.10",
+    "Y4.2"
+   ],
+   "to": [
+    "S5",
+    "S7"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program models behind an association, checked and not supported: programs for young children that teach attention, persistence and self-control, followed into later reading and math. No model was found with a gain on a grade 3 state test. The Tools of the Mind preschool curriculum had no positive effects and a few small negative ones through grade 1. The Head Start REDI classroom program kept classroom behavior and peer gains to grade 2, but its effects on reading tests were zero. Computer working-memory training did not raise reading or math, and math was lower after two years. The Chicago School Readiness Project showed little lasting effect by the end of high school.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "Some results were positive but fall short. REDI home visits, added to the classroom program, raised observer-rated task orientation in grade 3 (0.45 standard deviations), but the reading test gain (0.28) was not significant at the usual 5 percent level. Five self-regulation lessons in German first grades raised a researcher-given reading test by 0.39 after a year, with essentially no gain in math. The kindergarten version of Tools of the Mind had a small reading gain in the fall of grade 1 (0.14), with no later follow-up. A 2015 review found no compelling evidence that the link between these skills and achievement is causal. L-104 (attention and self-control at school entry, and later test scores) stays an association. Sits beside L-14 and L-140.",
+   "claims": [
+    "E-044",
+    "E-045",
+    "E-046",
+    "E-047",
+    "E-048",
+    "E-049",
+    "E-050",
+    "E-051"
+   ]
+  },
+  {
+   "id": "EP-13",
+   "source": "evidence registry",
+   "from": [
+    "Program type: sports-based youth development"
+   ],
+   "to": [
+    "Y5.4"
+   ],
+   "tier": "research-associated",
+   "summary": "Program type: sports-based youth development programs are associated with higher confidence. A meta-analysis found a significant pooled gain in confidence, and a randomized trial of an 18-week after-school sports mentoring program in 12 Hong Kong secondary schools raised students' belief in their own abilities by 0.22 standard deviations.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "Self-reported by students. The meta-analysis was checked from its abstract only, so its effect size is not verified. The trial measured self-efficacy, not general self-worth, was run in Hong Kong, and was also checked from its abstract only. See EP-14: the same studies found no gain in connection to others. This is not a route to a District indicator: the outcome is valued under the Board guardrails.",
+   "claims": [
+    "E-037",
+    "E-038"
+   ]
+  },
+  {
+   "id": "EP-14",
+   "source": "evidence registry",
+   "from": [
+    "Program type: sports-based youth development"
+   ],
+   "to": [
+    "Y3.1",
+    "Y3.3"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program type, checked and not supported: sports-based youth development programs and belonging or peer connection. The meta-analysis behind EP-13 found no significant effect on connection, and the Hong Kong randomized trial found none on social connectedness (-0.03 standard deviations).",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "The studies measured connection and social connectedness, which are close to belonging but not the same. Self-reported; both checked from abstracts only. Shown beside EP-13 so the null appears next to the confidence gain. This is not a route to a District indicator: the outcome is valued under the Board guardrails.",
+   "claims": [
+    "E-037",
+    "E-038"
+   ]
+  },
+  {
+   "id": "EP-15",
+   "source": "evidence registry",
+   "from": [
+    "Program type: after-school programs",
+    "Program type: summer programs"
+   ],
+   "to": [
+    "Y5.4",
+    "Y3.3"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program type, checked and not supported for confidence or peer relationships on their own: after-school and summer programs. A meta-analysis of 56 after-school studies of youth with marginalized identities found a small overall effect (0.20 standard deviations), but it pools behavior, school, social and self-perception outcomes and its abstract gives no separate result for confidence or peers. A meta-analysis of summer holiday programs found no change in self-esteem (0.02) and a borderline change in self-worth (0.05).",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "The after-school meta-analysis was checked from its abstract only. The summer results compare children before and after the program, mostly without a comparison group, and come from studies at high risk of bias; the same review describes a general trend toward better self-perception in studies it could not pool. Sits beside EP-06 (after-school programs and school results) and L-99. This is not a route to a District indicator: the outcome is valued under the Board guardrails.",
+   "claims": [
+    "E-036",
+    "E-040"
+   ]
+  },
+  {
+   "id": "EP-16",
+   "source": "evidence registry",
+   "from": [
+    "Program type: uniformed youth groups",
+    "Program type: residential youth service programs",
+    "Program type: outdoor adventure programs"
+   ],
+   "to": [
+    "Y4.7",
+    "Y5.4",
+    "Y3.1"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program types, checked and not supported as a group: teamwork, confidence and belonging. A randomized trial of new uniformed youth groups in 71 English secondary schools found very small differences in self-confidence (0.10 standard deviations) and teamwork (0.04) and no academic benefit. England's National Citizen Service raised one teamwork measure and lowered another, lowered social inclusion, and did not change belonging in the local area. A meta-analysis of outdoor adventure programs reports gains in self-esteem and social belonging, but its authors rate the evidence as very low in credibility.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "All self-reported. In the uniformed-group trial most of the students compared never took part, and the report gives no significance tests. The National Citizen Service study matched participants to non-participants and was not randomized. The outdoor adventure review was checked from its abstract only. No meta-analysis of programs and teamwork was found. This is not a route to a District indicator: the outcome is valued under the Board guardrails.",
+   "claims": [
+    "E-039",
+    "E-041",
+    "E-042"
+   ]
+  },
+  {
+   "id": "EP-17",
+   "source": "evidence registry",
+   "from": [
+    "Program model: Big Brothers Big Sisters community-based mentoring"
+   ],
+   "to": [
+    "Y3.1",
+    "Y3.3"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program model, checked and not supported for belonging or peer relationships themselves: Big Brothers Big Sisters community-based mentoring. A randomized trial that followed 1,353 adolescents for four years found lower loneliness among those offered a mentor (0.17 standard deviations), which is close to these outcomes but does not measure them.",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "Loneliness was measured with two questions, was not named in advance as an outcome, and 28 percent of the four-year scores were estimated. Both authors serve on the program's research advisory committee and have been paid consultants to it. Sits beside EP-07 (volunteer mentoring and school results). This is not a route to a District indicator: the outcome is valued under the Board guardrails.",
+   "claims": [
+    "E-043"
+   ]
+  },
+  {
+   "id": "EP-18",
+   "source": "evidence registry",
+   "from": [
+    "Y1.6",
+    "Y2.5"
+   ],
+   "to": [
+    "S1",
+    "S6",
+    "S8"
+   ],
+   "tier": "checked, not supported",
+   "summary": "Program type, checked and not supported for attendance or test scores: arts programs. Five randomized trials of arts-based programs in English primary schools found no significant effect on reading or writing (pooled writing effect -0.04 standard deviations across 5,255 pupils). In the Houston arts trial, students with disabilities attended more and scored higher in writing, but this is one group within a trial whose full sample showed no attendance gain (L-52).",
+   "programModel": "",
+   "typicalEffect": "",
+   "caveats": "The Houston paper was checked from its abstract only, which gives no effect sizes, and it is not independent of L-49, L-51 and L-52. A meta-analysis of learning an instrument found a 0.26 gain in randomized and other assigned-group studies, but it mixes thinking tests with school achievement, the math result was not significant, and it conflicts with the music meta-analysis in L-50. A randomized trial of the El Sistema youth orchestra program in Venezuela found a 0.10 gain in children's own reports of self-control that was not significant at the usual 5 percent level. Sits beside L-49 to L-55 and L-155.",
+   "claims": [
+    "E-052",
+    "E-053",
+    "E-054",
+    "E-055"
+   ]
   }
  ],
  "claims": {
@@ -5167,6 +5321,226 @@
    "effect_as_reported": "Playworks-exposed schools 0.6% lower proportion chronically absent (95% CI -1.1 to -0.1); Hispanic students -1.95% (95% CI -3.7 to -0.5); high-dose 24.6% vs 26.4% (95% CI -2.7 to -0.7).",
    "excerpt": "Playworks-exposed schools had a 0.6% (95% CI, -1.1 to -0.1) lower proportion of chronic absenteeism than nonexposed schools, with notable differences among Hispanic students (-1.95%; 95% CI, -3.7 to -0.5).",
    "checked_in": "evidence-registry/verification/batch2_results.csv"
+  },
+  "E-036": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://api.openalex.org/works/doi:10.1002/casp.2681",
+   "design": "Multi-level meta-analysis (56 studies, 615 effect sizes)",
+   "population_location": "K-12 youth with marginalized identities (youth of color, low-income); n = 128,538; countries not stated in the abstract",
+   "outcome": "Pooled internalizing, externalizing, school-related, social functioning and self-perception/identity outcomes",
+   "effect_as_reported": "g = 0.2049, p = .001, 95% CI 0.08 to 0.33; significant moderation by outcome source and measure type",
+   "excerpt": "Results indicated ASPs to have a small, yet significant positive overall effect on youth outcomes (g = 0.2049, p = .001, 95% CI = 0.08–0.33).",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-037": {
+   "verdict": "PARTIAL",
+   "correct_citation": "",
+   "fetched_url": "https://api.openalex.org/works/doi:10.1080/1750984X.2021.1875496",
+   "design": "Systematic review with seven meta-analyses (35 studies from 29 articles, 74 effect sizes)",
+   "population_location": "Youth in organized sport programs; countries and ages not stated in the abstract",
+   "outcome": "Competence, confidence, life skills, character, connection, PYD climate, health",
+   "effect_as_reported": "Small to medium significant effects on competence, confidence and life skills; no significant overall effect on character, connection, PYD climate or health. No effect sizes in the abstract",
+   "excerpt": "highlighted small to medium effects of PYD interventions on competence, confidence, and life skills outcomes. No significant overall effects were found for outcomes related to character, connection, PYD climate, and health.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-038": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1542/peds.2017-1543&resultType=core&format=json",
+   "design": "Randomized controlled trial, 1:1 individual assignment stratified by school, not blinded; October 2013 to June 2014",
+   "population_location": "664 students (mean age 12.3, 58.1% girls) from 12 secondary schools, Hong Kong",
+   "outcome": "Mental well-being, self-efficacy, resilience, social connectedness, physical well-being, fitness, physical activity",
+   "effect_as_reported": "Mental well-being d = 0.25 (0.10 to 0.40); self-efficacy d = 0.22 (0.07 to 0.37); resilience d = 0.19 (0.03 to 0.34); social connectedness d = -0.03 (-0.18 to 0.12), P = .72",
+   "excerpt": "self-efficacy (Cohen's d, 0.22; 95% CI, 0.07 to 0.37; P = .01), resilience (Cohen's d, 0.19; 95% CI, 0.03 to 0.34; P = .02)",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-039": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://files.eric.ed.gov/fulltext/ED581107.pdf",
+   "design": "Cluster randomized trial, schools randomized (38 treatment, 33 control), with process evaluation",
+   "population_location": "Year 9 students in 71 secondary schools in six areas of the north of England; 7,781 students in all, 3,347 analyzed for the survey outcomes",
+   "outcome": "Self-reported self-confidence and teamwork (survey built for this study); progress in English and math from internal school records",
+   "effect_as_reported": "Self-confidence +0.10; teamwork +0.04 (n = 3,347); English -0.09; math -0.09 (n = 3,170)",
+   "excerpt": "Participation in the intervention is associated with a small improvement in self-reported nonattainment outcomes including self-confidence and teamwork.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-040": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11352663/fullTextXML",
+   "design": "Systematic review and meta-analysis (26 studies: 3 RCTs, 3 non-randomized controlled, the rest within-group)",
+   "population_location": "Children ages 5 to 18 in summer holiday programs; 6,812 participants; 62% of studies from the United States",
+   "outcome": "Self-esteem; self-worth (also anxiety/depression, distress, narrative outcomes)",
+   "effect_as_reported": "Self-esteem SMD = 0.02 (-0.02 to 0.06), p = 0.21, 6 studies, n = 2,818; self-worth SMD = 0.05 (0.00 to 0.11), p = 0.05, 3 studies, n = 424",
+   "excerpt": "The results indicated that summer programs had no effect on self-esteem (SMD = 0.02, 95%CI −0.02, 0.06, p = 0.21, I2 = 0%).",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-041": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://api.openalex.org/works/doi:10.1080/14729679.2024.2386350",
+   "design": "Systematic review and meta-analysis of single-arm and multi-arm intervention studies",
+   "population_location": "Adolescents; six between-group studies (n = 1,143) and four within-group studies (n = 368); countries not in abstract",
+   "outcome": "Resilience, self-esteem, social belonging, self-efficacy, overall well-being",
+   "effect_as_reported": "Significant between-group improvements in resilience, self-esteem and social belonging versus no intervention; no change in self-efficacy or overall well-being. No effect sizes in the abstract",
+   "excerpt": "Findings indicate significant between-group improvements in resilience, self-esteem and social belonging when OAE was compared to no intervention, but no self-efficacy and overall wellbeing changes were observed.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-042": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.gov.uk/government/publications/national-citizen-service-evaluation-2023-to-2025/evaluation-of-national-citizen-service-2023-to-2025",
+   "design": "Quasi-experimental: propensity score matching with difference-in-differences; online baseline and follow-up surveys",
+   "population_location": "Ages 16 to 17, England; 2,984 residential participants and 2,949 comparison youth",
+   "outcome": "Self-reported leadership, teamwork (two measures), responsibility, social inclusion, local belonging, and others",
+   "effect_as_reported": "Leadership +0.2; Teamwork B +0.16; Teamwork A -0.12; responsibility -0.21; social inclusion -0.16; local belonging not significant; also empathy -0.08 and problem solving +0.1",
+   "excerpt": "results demonstrate a statistically significant increase in the summary measure Teamwork B, i.e. seeking help and helping others, with an impact estimate of 0.16",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-043": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.mdpi.com/2673-995X/6/4/152",
+   "design": "Individually randomized trial (1,011 treatment, 342 control), four-year follow-up; intention-to-treat and complier average causal effect analyses",
+   "population_location": "1,353 adolescents (mean age 12.3) in Big Brothers Big Sisters of America community-based programs, United States",
+   "outcome": "Youth self-report of loneliness, average of two items (\"I felt alone,\" \"I felt lonely\") over the past 7 days",
+   "effect_as_reported": "Intention-to-treat SMD 0.172; matched youth (CACE) SMD 0.254, both toward less loneliness; 0.137 and 0.201 without covariates",
+   "excerpt": "Both effects were significant in the direction of lower reported loneliness (standardized mean differences [SMDs] of 0.172 and 0.254, respectively).",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-044": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7986366/fullTextXML",
+   "design": "Cluster randomized trial (60 classrooms: 32 Tools, 28 control), followed to end of first grade",
+   "population_location": "877 prekindergarten children (498 Tools, 379 control), United States; 778 assessed in spring of first grade",
+   "outcome": "Woodcock-Johnson achievement, executive function tasks, teacher-rated interpersonal and work-related skills",
+   "effect_as_reported": "Kindergarten letter-word d = -0.16 and quantitative concepts d = -0.21; first grade spelling d = -0.17; also kindergarten Corsi backward span d = -0.16 and first grade Copy Design d = -0.13; all favor control",
+   "excerpt": "There were no positive effects for Tools on any of the outcomes.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-045": {
+   "verdict": "PARTIAL",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4229187/fullTextXML",
+   "design": "Cluster randomized trial, mostly schools randomized (16 treatment, 13 control); classrooms randomized in two schools",
+   "population_location": "759 kindergarten children, 79 classrooms, 29 schools, 12 districts, United States",
+   "outcome": "Executive function, attention, stress physiology; Woodcock-Johnson reading and math; expressive vocabulary",
+   "effect_as_reported": "End of kindergarten: backward digit span ES .14, reaction time ES .12, math ES .13. Fall of first grade: reading ES .14 (b 3.32, se 1.45), vocabulary ES .10 (b 2.16, se 1.14), math ES .07 (b 1.36, se 1.01, p<.10)",
+   "excerpt": "main effect of the Tools of the Mind program on reading ability, b = 2.00, se = 1.42, p<.10, ES = .07, increased and became significant, b = 3.32, se = 1.45, p<.05, ES = .14.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-046": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5247307",
+   "design": "Follow-up of two combined randomized trials (trial 1 randomized 25 Head Start centers; trial 2 randomized 200 children); second-trial data propensity weighted; intent to treat",
+   "population_location": "556 low-income Head Start children, three Pennsylvania counties; 13.3% attrition by second grade",
+   "outcome": "Teacher-rated and child-rated social-emotional outcomes; WJ-III Letter-Word Identification, TOWRE sight words and phonemic decoding; teacher-rated reading and math",
+   "effect_as_reported": "REDI-C vs usual Head Start: participation .24*, social competence .26*, peer problems -.28*, letter-word -.02, sight words -.01, decoding .00, reading .16, math .12 (last five not significant)",
+   "excerpt": "Relative to usual practice Head Start, REDI-C did not produce significant effects on the second grade academic measures.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-047": {
+   "verdict": "PARTIAL",
+   "correct_citation": "",
+   "fetched_url": "https://sites.psu.edu/redi/files/2020/01/jamapediatrics_Bierman_2018_oi_180024.pdf",
+   "design": "Randomized trial, families randomized within classrooms; intent to treat with multiple imputation",
+   "population_location": "200 low-income families, 24 Head Start centers, 3 Pennsylvania counties; 153 (76.5%) with third grade data",
+   "outcome": "TOWRE sight word fluency (direct); teacher-rated reading and math; assessor-rated task orientation; social understanding; home problems; services",
+   "effect_as_reported": "Sight words d=0.28 (95% CI -0.02 to 0.58); teacher-rated academics d=0.29 (0.01 to 0.57); task orientation d=0.45 (0.16 to 0.73)",
+   "excerpt": "REDI-P promoted improvements in direct assessments of child sight word reading fluency (d = 0.28) and teacher-rated academic performance in third grade (d = 0.29).",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-048": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://download.uni-mainz.de/RePEc/pdf/Discussion_Paper_2210.pdf",
+   "design": "Randomized field experiment, classes randomized within schools; standard errors clustered by class",
+   "population_location": "572 first graders, 31 classes, 12 schools, Germany",
+   "outcome": "Computer-based reading comprehension test (blind staff); teacher ratings; go/no-go task; secondary school track reported in a parent survey",
+   "effect_as_reported": "Reading test 0.20 SD (P=0.020) at 4-5 weeks; 0.21 SD (P=0.111) at 6 months; 0.39 SD (P=0.006) at 12-13 months; advanced track +13.3 points (95% CI 4.0 to 22.6)",
+   "excerpt": "However, the treatment effect in t3 becomes sizeable and highly significant (d.f. = 30, P = 0.006, effect size = 0.39 s.d., 95% CI = [0.122; 0.660]).",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-049": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1001/jamapediatrics.2015.4568&resultType=core&format=json",
+   "design": "Population-based randomized clinical trial, individual randomization, intention to treat",
+   "population_location": "452 first graders (226 per arm) with low working memory, 44 schools, Melbourne, Australia; 88% retained at 2 years",
+   "outcome": "Directly assessed reading, math and spelling (primary); working memory; parent, teacher and child reports",
+   "effect_as_reported": "Math at 2 years: mean difference -3.0 (95% CI -5.4 to -0.7; P=.01); visuospatial short-term memory 0.43 at 6 months, 0.49 at 12 months, none at 24 months",
+   "excerpt": "There were no benefits to any other outcomes; in fact, the math scores of the children in the intervention arm were worse at 2 years (mean difference, -3.0 [95% CI, -5.4 to -0.7]; P = .01).",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-050": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10840912",
+   "design": "Long-term follow-up of a cluster randomized trial (18 Head Start centers), multilevel models with and without covariates",
+   "population_location": "430 of 602 original participants (71%), low-income Chicago children, 11 to 14 years later",
+   "outcome": "SAT and National Student Clearinghouse enrollment (administrative); direct executive function and emotion tasks; self-report surveys",
+   "effect_as_reported": "1 of 17 outcomes significant in main models, and it was negative: College Planning survey index -0.25 (SE 0.12, p<.05); SAT and enrollment not significant but pointing negative",
+   "excerpt": "Across our estimates, we found little evidence that the program had lasting impacts on indicators of late-adolescent functioning.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-051": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://api.openalex.org/works/doi:10.3102/0034654314561338",
+   "design": "Systematic review with meta-analysis",
+   "population_location": "Studies of executive function and school achievement; number of studies and samples not in abstract",
+   "outcome": "Reading and math achievement",
+   "effect_as_reported": "Described only as a moderate unconditional association; no effect size in abstract",
+   "excerpt": "finds no compelling evidence that a causal association between the two exists.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-052": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://discovery.ucl.ac.uk/10134110/1/learning_about_culture_overarching_evaluators_report.pdf",
+   "design": "Overview and pooled analysis of five school-based randomized trials",
+   "population_location": "About 8,500 pupils in 400 state primary schools, England; two trials with younger pupils (KS1), three with Year 5 pupils",
+   "outcome": "PIRA reading test, Renfrew Bus Story, writing assessment measure; secondary: writing self-efficacy, ideation",
+   "effect_as_reported": "Reading: First Thing Music 0.07 (-0.02 to 0.19), Speech Bubbles -0.05 (-0.2 to 0.1); pooled writing -0.04 (-0.14 to 0.07; n=5255; p=0.49); pooled writing self-efficacy 0.07 (-0.00 to 0.14; p=0.06)",
+   "excerpt": "did not, on average have statistically significantly higher attainment at the end of the school year as compared to their peers in the business-as-usual control group.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-053": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://api.openalex.org/works/doi:10.1080/19345747.2026.2694544",
+   "design": "Secondary analysis of administrative data from a school-level randomized controlled trial",
+   "population_location": "K-8 students receiving special education services, 42 elementary and middle public schools, Houston",
+   "outcome": "Disciplinary infractions, attendance, standardized test scores including writing (administrative records)",
+   "effect_as_reported": "Direction only; no effect sizes or significance levels in abstract",
+   "excerpt": "substantially increasing arts learning opportunities in under-resourced schools led to fewer disciplinary infractions, improved attendance, and higher writing scores on standardized tests for students with disabilities.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-054": {
+   "verdict": "PARTIAL",
+   "correct_citation": "",
+   "fetched_url": "https://psyarxiv.com/4bm8v/download",
+   "design": "Meta-analysis of pre-post controlled studies (robust variance estimation)",
+   "population_location": "34 independent samples, 176 effect sizes, 5,998 children and adolescents, international",
+   "outcome": "Cognitive skills and academic achievement combined",
+   "effect_as_reported": "Randomized plus non-randomized studies: 0.26 (95% CI 0.12 to 0.39); all studies including self-selected: 0.19 (0.10 to 0.28); randomized 0.26, non-randomized 0.25, self-selected 0.11; literacy 0.20; mathematics 0.23 (CI -0.41 to 0.87)",
+   "excerpt": "The overall meta-analysis, including both randomized and non-randomized studies, showed a positive and significant average effect of musical training",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
+  },
+  "E-055": {
+   "verdict": "SUPPORTED",
+   "correct_citation": "",
+   "fetched_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5602103/fullTextXML",
+   "design": "Randomized trial of early vs delayed admission, randomized by guardian (2,529) within site; intention to treat with child fixed effects",
+   "population_location": "2,914 children ages 6 to 14, 16 music centers, Venezuela; about 75% completed follow-up",
+   "outcome": "26 outcomes: self-report and guardian-report scales plus computer tasks",
+   "effect_as_reported": "Child-reported self-control 0.095 SD (90% CI 0.013 to 0.177, p=.056); child-reported difficulties -0.081 SD (90% CI -0.160 to -0.003, p=.088)",
+   "excerpt": "After 1 year, full-sample ITT estimates indicate improved self-control (by 0.10 standard deviations) and reduced behavioral difficulties (by 0.08 standard deviations), both significant at 10% after controlling for multiple hypothesis testing.",
+   "checked_in": "evidence-registry/verification/batch3_results.csv"
   },
   "KV-002": {
    "verdict": "SUPPORTED",

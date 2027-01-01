@@ -21,6 +21,9 @@ It is not part of the codebook and never part of the coding prompt.
   Registry pathway ids are `EP-01`, `EP-02` and so on. A "step finding" (research that
   reaching an outcome predicts a District indicator) has no program model and a summary that
   starts with "Step finding:".
+  When the research is about whether a kind of program moves an outcome partners state, `from`
+  names it ("Program type: ..." or "Program model: ...") and `to` is the outcome code. Such a
+  row is not a route to a District indicator, and its caveats say so.
 - `verification/batchN_claims.csv` and `batchN_results.csv`: what each independent checker
   was given, and what it found. Registry claim ids are `E-001`, `E-002` and so on.
 - `evidence_registry.json`: built by `python3 codebook-refinement/evidence-registry/build_registry.py`.
